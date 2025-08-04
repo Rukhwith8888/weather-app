@@ -1,0 +1,86 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(185deg, #4731d1, #4ad8e3);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Weather card container */
+.container {
+  background: #ffffff;
+  padding: 30px 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+  transition: transform 0.2s ease;
+}
+
+.container:hover {
+  transform: scale(1.02);
+}
+
+/* Input styles */
+input {
+  padding: 12px;
+  margin: 10px 0;
+  width: 100%;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+/* Button styles */
+button {
+  background-color: #ffa600;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 25px;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 200px;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #ffb12b;
+  color: #fff7e6;
+}
+
+/* Responsive behavior */
+@media screen and (max-width: 768px) {
+  .container {
+    padding: 20px 15px;
+    max-width: 90%;
+  }
+
+  input {
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .container {
+    padding: 15px 10px;
+  }
+
+  input,
+  button {
+    font-size: 13px;
+  }
+}
